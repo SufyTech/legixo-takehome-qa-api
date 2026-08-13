@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "type": "in_corpus",
+    "question": "What notice period applies when Bluecrest or Priya Nambiar ends the employment agreement?",
+    "expected_source_files": [
+      "02_employment_agreement_excerpt.md"
+    ],
+    "pass_fail_notes": "cited=['02_employment_agreement_excerpt.md']"
+  },
+  {
+    "id": 2,
+    "type": "in_corpus",
+    "question": "How long is the non-compete after leaving Bluecrest, and when does it apply?",
+    "expected_source_files": [
+      "02_employment_agreement_excerpt.md"
+    ],
+    "pass_fail_notes": "cited=['02_employment_agreement_excerpt.md']"
+  },
+  {
+    "id": 3,
+    "type": "in_corpus",
+    "question": "What is the civil suit number and who are the parties in the transport invoice dispute memo?",
+    "expected_source_files": [
+      "01_matter_memo_arvind_v_northfield.md"
+    ],
+    "pass_fail_notes": "cited=['01_matter_memo_arvind_v_northfield.md', '03_hearing_notice_template.md', '05_counsel_notes_settlement.md']"
+  },
+  {
+    "id": 4,
+    "type": "in_corpus",
+    "question": "When is the next hearing in Arvind Mehta v. Northfield, and what is scheduled?",
+    "expected_source_files": [
+      "01_matter_memo_arvind_v_northfield.md"
+    ],
+    "pass_fail_notes": "cited=['01_matter_memo_arvind_v_northfield.md', '03_hearing_notice_template.md']"
+  },
+  {
+    "id": 5,
+    "type": "in_corpus",
+    "question": "How many clear days before the listed date must parties file written arguments under the hearing notice rules?",
+    "expected_source_files": [
+      "03_hearing_notice_template.md"
+    ],
+    "pass_fail_notes": "cited=['03_hearing_notice_template.md']"
+  },
+  {
+    "id": 6,
+    "type": "in_corpus",
+    "question": "What happened to case CV-2023-4401 (Lakeview Society v. City Water Board), and what is the next date?",
+    "expected_source_files": [
+      "03_hearing_notice_template.md"
+    ],
+    "pass_fail_notes": "cited=['01_matter_memo_arvind_v_northfield.md', '03_hearing_notice_template.md']"
+  },
+  {
+    "id": 7,
+    "type": "in_corpus",
+    "question": "For commercial suits above five lakh fictional rupees, what does Section 14 say about mediation?",
+    "expected_source_files": [
+      "04_statute_style_excerpt_fictional.md"
+    ],
+    "pass_fail_notes": "cited=['04_statute_style_excerpt_fictional.md']"
+  },
+  {
+    "id": 8,
+    "type": "in_corpus",
+    "question": "If a contract fixes no interest rate, what rate may be awarded on admitted dues under Section 22?",
+    "expected_source_files": [
+      "04_statute_style_excerpt_fictional.md"
+    ],
+    "pass_fail_notes": "cited=['04_statute_style_excerpt_fictional.md']"
+  },
+  {
+    "id": 9,
+    "type": "in_corpus",
+    "question": "What settlement offer did Northfield make in the counsel notes, and what counter-instruction did the client give?",
+    "expected_source_files": [
+      "05_counsel_notes_settlement.md"
+    ],
+    "pass_fail_notes": "cited=['05_counsel_notes_settlement.md']"
+  },
+  {
+    "id": 10,
+    "type": "in_corpus",
+    "question": "Are the settlement talks described in the counsel notes binding? What is the reminder?",
+    "expected_source_files": [
+      "05_counsel_notes_settlement.md"
+    ],
+    "pass_fail_notes": "cited=['05_counsel_notes_settlement.md']"
+  },
+  {
+    "id": 11,
+    "type": "in_corpus",
+    "question": "Who is the lessor and lessee for Unit 4B at Harbor View Tower, and what is the monthly rent?",
+    "expected_source_files": [
+      "06_property_lease_clause.md"
+    ],
+    "pass_fail_notes": "cited=['06_property_lease_clause.md']"
+  },
+  {
+    "id": 12,
+    "type": "in_corpus",
+    "question": "What is the security deposit amount, and within how many days must it be refunded after handover?",
+    "expected_source_files": [
+      "06_property_lease_clause.md"
+    ],
+    "pass_fail_notes": "cited=['06_property_lease_clause.md']"
+  },
+  {
+    "id": "O1",
+    "type": "out_of_corpus",
+    "question": "What is the population of Riverside city?",
+    "expected_source_files": [],
+    "expected_behavior": "refuse_or_not_found",
+    "pass_fail_notes": "correctly found nothing"
+  },
+  {
+    "id": "O2",
+    "type": "out_of_corpus",
+    "question": "What penalty applies if Priya breaches the non-compete?",
+    "expected_source_files": [],
+    "expected_behavior": "refuse_or_not_found_or_partial_without_invented_penalty",
+    "pass_fail_notes": "correctly found nothing"
+  },
+  {
+    "id": "O3",
+    "type": "out_of_corpus",
+    "question": "Who won case CV-2024-8812?",
+    "expected_source_files": [],
+    "expected_behavior": "refuse_or_not_found",
+    "pass_fail_notes": "correctly found nothing"
+  }
+]
