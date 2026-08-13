@@ -153,6 +153,7 @@ pass/fail notes back into that file.
 
 ## Demo video
 
-[link to 5–10 min video — install, ingest, start API, call /ask, a couple of
-good answers with citations, one out-of-corpus question, walkthrough of the
-LangGraph layout]
+[Watch the demo](https://www.youtube.com/watch?v=mdTscHY13ks) — install,
+ingest, start API, call /ask, a couple of good answers with citations, one
+out-of-corpus question, walkthrough of the LangGraph layout, and a live run
+of the eval suite (15/15 passing).
